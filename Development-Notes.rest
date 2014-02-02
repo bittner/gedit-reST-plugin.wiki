@@ -1,0 +1,7 @@
+Porting plugin to GEdit 3
+=========================
+   * http://www.micahcarrick.com/writing-plugins-for-gedit-3-in-python.html
+   * https://wiki.gnome.org/Apps/Gedit/PythonPluginHowTo
+   * https://developer.gnome.org/gedit/stable/
+   * https://answers.launchpad.net/ubuntu/+source/gedit/+question/158045
+   * http://askubuntu.com/questions/185365/what-package-do-i-need-to-install-to-develop-plugins-for-gedit
