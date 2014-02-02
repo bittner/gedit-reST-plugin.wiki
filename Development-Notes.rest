@@ -12,7 +12,13 @@ The original version of this plugin was written for GEdit prior to version 3. Un
 Known Issues
 ------------
 
-When you get warnings on the console upon starting ``gedit`` (e.g. on Ubuntu 13.10 Saucy) it's likely that you have to install package ``gir1.2-gtksource-3.0``::
+When you get
+
+1. warnings on the console upon starting ``gedit`` (e.g. on Ubuntu 13.10 Saucy),
+#. errors when activating plugins (several ones) in the Preferences dialog,
+#. import errors with python/python3, e.g. for ``Gedit``,
+
+it's likely that you have to install package ``gir1.2-gtksource-3.0``::
 
     sudo apt-get install gir1.2-gtksource-3.0
 
