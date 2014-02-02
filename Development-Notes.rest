@@ -24,3 +24,13 @@ it's likely that you have to install package ``gir1.2-gtksource-3.0``::
     sudo apt-get install gir1.2-gtksource-3.0
 
 See also: http://askubuntu.com/questions/369915/warnings-while-launching-gedit-from-the-ubuntu-terminal
+
+Imports to be replaced
+----------------------
+
+`__init.py__ <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/__init__.py>`_
+    replace ``gtkhtml2`` by ``webkit`` (install Python bindings with: ``sudo apt-get install python-webkit``)
+`makeTable.py <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/makeTable.py>`_
+    replace ``cStringIO`` by ``io`` -- **done**
+`RegisterPygment.py <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/RegisterPygment.py>`_
+    replace ``docutils`` by ``???``
