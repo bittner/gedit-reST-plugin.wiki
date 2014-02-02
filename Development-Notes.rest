@@ -1,7 +1,10 @@
 Porting plugin to GEdit 3
 =========================
-   * http://www.micahcarrick.com/writing-plugins-for-gedit-3-in-python.html
-   * https://wiki.gnome.org/Apps/Gedit/PythonPluginHowTo
-   * https://developer.gnome.org/gedit/stable/
-   * https://answers.launchpad.net/ubuntu/+source/gedit/+question/158045
-   * http://askubuntu.com/questions/185365/what-package-do-i-need-to-install-to-develop-plugins-for-gedit
+
+The original version of this plugin was written for GEdit prior to version 3. Unfortunately, version 3 introduced a new API. Old plugins aren't compatible anymore. More infos here:
+
+- http://www.micahcarrick.com/writing-plugins-for-gedit-3-in-python.html
+- https://wiki.gnome.org/Apps/Gedit/PythonPluginHowTo
+- https://developer.gnome.org/gedit/stable/
+- https://answers.launchpad.net/ubuntu/+source/gedit/+question/158045
+- http://askubuntu.com/questions/185365/what-package-do-i-need-to-install-to-develop-plugins-for-gedit
