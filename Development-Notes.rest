@@ -8,3 +8,12 @@ The original version of this plugin was written for GEdit prior to version 3. Un
 - https://developer.gnome.org/gedit/stable/
 - https://answers.launchpad.net/ubuntu/+source/gedit/+question/158045
 - http://askubuntu.com/questions/185365/what-package-do-i-need-to-install-to-develop-plugins-for-gedit
+
+Known Issues
+------------
+
+When you get warnings on the console upon starting ``gedit`` (e.g. on Ubuntu 13.10 Saucy) it's likely that you have to install package ``gir1.2-gtksource-3.0``::
+
+    sudo apt-get install gir1.2-gtksource-3.0
+
+See also: http://askubuntu.com/questions/369915/warnings-while-launching-gedit-from-the-ubuntu-terminal
