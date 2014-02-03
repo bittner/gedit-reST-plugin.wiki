@@ -35,6 +35,6 @@ Imports to be replaced
 `RegisterPygment.py <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/RegisterPygment.py>`_
     replace ``docutils`` by ``???``
 
-**Samples**
+Samples:
 
 - Programming example with Python bindings: http://arstechnica.com/information-technology/2009/07/how-to-build-a-desktop-wysiwyg-editor-with-webkit-and-html-5/
