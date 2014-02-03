@@ -31,7 +31,7 @@ Imports to be replaced
 `__init.py__ <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/__init__.py>`_
     replace ``gtkhtml2`` by ``webkit`` [#]_, [#]_ (may need to install Python bindings with: ``sudo apt-get install python-webkit``)
 `makeTable.py <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/makeTable.py>`_
-    replace ``cStringIO`` by ``io`` -- **done**
+    replace ``cStringIO`` by ``io`` - **done**
 `RegisterPygment.py <https://github.com/bittner/gedit-reST-plugin/blob/master/reST/RegisterPygment.py>`_
     replace ``docutils`` by ``???``
 
