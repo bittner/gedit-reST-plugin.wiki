@@ -37,3 +37,5 @@ Imports to be replaced
 
 .. [#] Programming example with Python bindings: http://arstechnica.com/information-technology/2009/07/how-to-build-a-desktop-wysiwyg-editor-with-webkit-and-html-5/
 .. [#] e.g. ``from gi.repository import WebKit``
+
+--------------
