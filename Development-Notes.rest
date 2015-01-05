@@ -38,3 +38,9 @@ Imports to be replaced
 Samples:
 
 - Programming example with Python bindings: http://arstechnica.com/information-technology/2009/07/how-to-build-a-desktop-wysiwyg-editor-with-webkit-and-html-5/
+
+See Also
+--------
+
+* `GEdit API documentation <https://developer.gnome.org/gedit/stable/>`_
+* `Using the API documentation <http://www.micahcarrick.com/writing-plugins-for-gedit-3-in-python.html#api_documentation>`_
